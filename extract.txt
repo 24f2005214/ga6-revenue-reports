@@ -1,0 +1,28 @@
+GA6 revenue extraction procedure
+
+Source: Revenue Observatory chart on exam.sanand.workers.dev/tds-2026-09-ga6
+Assignment ID: 5cd2035cbe75973c7e06abb0
+
+Reproducible manual extraction:
+1. Open the GA6 assessment page and choose "Open your chart" when the chart is available.
+2. Read the assignment ID shown directly above the chart.
+3. Select each date button in order, D01 through D12.
+4. For each selected date, read the exact whole-dollar value shown in the chart's detail text. Do not estimate from the y-axis or point position.
+5. Record the displayed value against its date code and place the values in report.json under the "values" object.
+6. Validate that all twelve date codes are present and that each value is an integer.
+
+Values transcribed from the exact-value display:
+D01 37356
+D02 41434
+D03 27570
+D04 93419
+D05 94415
+D06 88574
+D07 36492
+D08 75442
+D09 77973
+D10 24157
+D11 53948
+D12 36321
+
+No automated browser agent was used for this extraction; the chart's date controls were selected manually and the exact displayed values were transcribed.
